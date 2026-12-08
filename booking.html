@@ -5,9 +5,7 @@
     <meta name="facebook-domain-verification" content="j1hs2sma5d6pexpwbskfn273llij3x" />
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
     <meta name="description" content="Experience premium relaxation at COLA Wellness Center in Riyadh. Luxury Cave & Wellness Suite offering world-class therapeutic massage and premium Moroccan bath treatments by certified professional therapists from the Philippines.">
-               
     <title>COLA Wellness Center | Riyadh</title>
 
     <meta property="og:type" content="website">
@@ -16,12 +14,12 @@
     <meta property="og:url" content="https://cola-wellness.vercel.app/">
     <meta property="og:site_name" content="COLA Wellness Center">
     <meta property="fb:app_id" content="1642501186769355" />
-    
+
     <meta property="og:image" content="https://cola-wellness.vercel.app/og-image.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:image:type" content="image/jpeg">
-    
+
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="COLA Wellness Center | Riyadh">
     <meta name="twitter:description" content="Experience premium relaxation at COLA Wellness Center in Riyadh. Luxury Cave & Wellness Suite.">
@@ -31,26 +29,22 @@
     <link class="apple-touch-icon" href="https://cola-wellness.vercel.app/colalogo.png">
     <link rel="icon" type="image/png" href="colalogo.png">
     <link rel="shortcut icon" type="image/png" href="colalogo.png">
-    
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-D2G4SM9JGJ">
-</script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
 
-  gtag('config', 'G-D2G4SM9JGJ');
-</script>
-</script>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-D2G4SM9JGJ"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-D2G4SM9JGJ');
+    </script>
 
-   <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-    
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    
+
     <style>
         :root {
             --gold: #d4a017;
@@ -59,7 +53,6 @@
             --pure-gold: #FFD700;
             --yellow-btn: #e6b012;
         }
-        
         body {
             font-family: 'Montserrat', sans-serif;
             background-color: #0d0d0d;
@@ -68,7 +61,6 @@
             margin: 0;
             user-select: none;
         }
-     
         .luxury-font {
             font-family: 'Cinzel', serif;
         }
@@ -84,7 +76,7 @@
         .gold-border {
             border-color: #C49A33;
         }
-     
+
         /* BACKGROUND SLIDESHOW */
         .slideshow-container {
             position: fixed;
@@ -96,7 +88,6 @@
             pointer-events: none;
             overflow: hidden;
         }
-
         .slide {
             position: absolute;
             width: 100%;
@@ -107,7 +98,6 @@
             filter: brightness(0.25) contrast(1.05) saturate(0.85);
             animation: natureSlideshow 24s linear infinite;
         }
-
         .slide:nth-child(1) { background-image: url('https://images.unsplash.com/photo-1441974231531-c6227db76b6e?q=80&w=1920'); animation-delay: 0s; }
         .slide:nth-child(2) { background-image: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1920'); animation-delay: 6s; }
         .slide:nth-child(3) { background-image: url('https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?q=80&w=1920'); animation-delay: 12s; }
@@ -126,7 +116,6 @@
             0% { transform: translateX(0); }
             100% { transform: translateX(calc(-226px * 7)); }
         }
-
         .slider-track-right {
             display: flex;
             width: max-content;
@@ -138,7 +127,7 @@
 
         .no-scrollbar::-webkit-scrollbar { display: none; }
         .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
-        
+
         .typewriter-cursor::after {
             content: '|';
             animation: blink 0.8s infinite;
@@ -158,13 +147,17 @@
             gap: 24px;
             width: 100%;
         }
-        @media (min-width: 640px) { .booking-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-        @media (min-width: 1024px) { .booking-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+        @media (min-width: 640px) {
+            .booking-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        }
+        @media (min-width: 1024px) {
+            .booking-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+        }
 
-        .service-card { 
+        .service-card {
             position: relative;
-            padding: 40px 24px; 
-            border-radius: 24px; 
+            padding: 40px 24px;
+            border-radius: 24px;
             display: flex;
             flex-direction: column;
             align-items: center;
@@ -176,24 +169,41 @@
             transition: all 0.3s ease;
             cursor: pointer;
         }
-        
         .service-card:hover {
             transform: translateY(-5px);
             border-color: #f1b71c;
             box-shadow: 0 10px 25px rgba(212, 175, 55, 0.15), inset 0 0 30px rgba(0,0,0,0.8);
         }
-
-        .service-card i { font-size: 32px; color: #f1b71c; margin-bottom: 12px; }
-        .service-card h3 { font-family: 'Cinzel', serif; font-size: 22px; font-weight: 700; color: #ffffff; margin-bottom: 4px; }
-        .service-card .arabic-title { font-size: 18px; color: #f1b71c; font-weight: 700; margin-bottom: 16px; }
-        .service-card p { font-size: 13px; color: #b3b3b3; line-height: 1.6; margin-bottom: 24px; }
-
-        .price-btn { 
-            background: #000000; 
-            color: #f1b71c; 
-            padding: 10px 32px; 
-            border-radius: 9999px; 
-            font-weight: 700; 
+        .service-card i {
+            font-size: 32px;
+            color: #f1b71c;
+            margin-bottom: 12px;
+        }
+        .service-card h3 {
+            font-family: 'Cinzel', serif;
+            font-size: 22px;
+            font-weight: 700;
+            color: #ffffff;
+            margin-bottom: 4px;
+        }
+        .service-card .arabic-title {
+            font-size: 18px;
+            color: #f1b71c;
+            font-weight: 700;
+            margin-bottom: 16px;
+        }
+        .service-card p {
+            font-size: 13px;
+            color: #b3b3b3;
+            line-height: 1.6;
+            margin-bottom: 24px;
+        }
+        .price-btn {
+            background: #000000;
+            color: #f1b71c;
+            padding: 10px 32px;
+            border-radius: 9999px;
+            font-weight: 700;
             font-size: 13px;
             letter-spacing: 0.05em;
             border: 1px solid rgba(212, 175, 55, 0.4);
@@ -206,7 +216,7 @@
             color: #000000;
         }
 
-        .premium-card { 
+        .premium-card {
             background: linear-gradient(145deg, #d4a017 0%, #a87909 100%) !important;
             border: 1px solid #ffffff !important;
             box-shadow: 0 10px 30px rgba(212, 160, 23, 0.3);
@@ -215,9 +225,9 @@
         .premium-card h3 { color: #000000 !important; font-weight: 800; }
         .premium-card .arabic-title { color: #000000 !important; }
         .premium-card p { color: #1a1a1a !important; font-weight: 500; }
-        .premium-card .price-btn { 
-            background: #000000 !important; 
-            color: #f1b71c !important; 
+        .premium-card .price-btn {
+            background: #000000 !important;
+            color: #f1b71c !important;
             border: none !important;
         }
 
@@ -248,7 +258,6 @@
     </style>
 </head>
 <body class="min-h-screen flex flex-col justify-between relative">
-
     <div class="slideshow-container">
         <div class="slide"></div>
         <div class="slide"></div>
@@ -267,14 +276,13 @@
                 </div>
             </div>
             <div class="flex md:hidden items-center space-x-2">
-                <a href="https://wa.me/966560958973" class="p-2 bg-emerald-600/20 border border-emerald-500/40 text-emerald-400 rounded-lg active:bg-emerald-600/40">
+                <a href="https://wa.me/966560958973" class="p-2 bg-emerald-600/20 border border-emerald-500/40 text-emerald-400 rounded-lg active:bg-emerald-600/40" aria-label="Chat on WhatsApp">
                     <i class="fa-brands fa-whatsapp text-lg"></i>
                 </a>
             </div>
         </div>
-
         <nav class="w-full md:w-auto flex flex-row overflow-x-auto no-scrollbar justify-start md:justify-center items-center space-x-5 text-[10px] tracking-widest uppercase text-zinc-300 font-medium py-1">
-            <a href="index.html" class="hover:text-amber-400 text-amber-400 font-semibold whitespace-nowrap transition-colors">Home</a>
+            <a href="index.html" class="hover:text-amber-400 whitespace-nowrap transition-colors">Home</a>
             <a href="Facilities.html" class="hover:text-amber-400 whitespace-nowrap transition-colors">Facilities</a>
             <a href="servicemenu.html" class="hover:text-amber-400 whitespace-nowrap transition-colors">Service Menu</a>
             <a href="promotion.html" class="hover:text-amber-400 whitespace-nowrap transition-colors">Event/Promotion</a>
@@ -282,9 +290,8 @@
             <a href="https://www.facebook.com/sweetcola31/" target="_blank" class="hover:text-amber-400 whitespace-nowrap transition-colors">Facebook</a>
             <a href="https://g.page/r/CbAoACwjDz6lEBM/review" target="_blank" class="hover:text-amber-400 whitespace-nowrap transition-colors">Rate/Review</a>
             <a href="about.html" class="hover:text-amber-400 whitespace-nowrap transition-colors">About</a>
-            <a href="booking.html" class="hover:text-amber-400 whitespace-nowrap transition-colors">Book Now</a>
+            <a href="booking.html" class="hover:text-amber-400 text-amber-400 font-semibold whitespace-nowrap transition-colors">Book Now</a>
         </nav>
-
         <div class="hidden md:block">
             <a href="booking.html" class="border border-amber-500/50 text-amber-400 text-[10px] tracking-widest font-semibold uppercase py-2 px-5 rounded hover:bg-amber-500/20 transition-all duration-300">
                 Book Online
@@ -301,10 +308,9 @@
             Immerse yourself in full relaxation and pure luxury
         </p>
     </div>
-    
+
     <!-- MAIN CONTENT -->
     <main class="flex-grow w-full max-w-7xl mx-auto flex flex-col gap-10 py-4 px-4 relative z-20 mb-16">
-
         <!-- ZONE SLIDER -->
         <div class="w-full flex flex-col gap-3">
             <div class="flex items-center gap-2 px-2 text-zinc-300 text-[11px] tracking-widest uppercase font-bold">
@@ -312,7 +318,6 @@
             </div>
             <div class="w-full overflow-hidden bg-black/40 backdrop-blur-md py-4 rounded-2xl border border-zinc-800/50">
                 <div class="slider-track-right gap-4 px-2">
-                    <!-- Slide Items -->
                     <div class="slider-item" style="background-image: url('FixPlus_20260522_015636857.jpg');">
                         <span class="text-[10px] font-bold tracking-wider uppercase bg-black/80 px-3 py-1.5 rounded text-amber-400 border border-amber-500/20 relative z-20">Luxury Room</span>
                     </div>
@@ -328,7 +333,6 @@
                     <div class="slider-item" style="background-image: url('FixPlus_20260520_035318194.jpg');">
                         <span class="text-[10px] font-bold tracking-wider uppercase bg-black/80 px-3 py-1.5 rounded text-amber-400 border border-amber-500/20 relative z-20">Therapy Lounge</span>
                     </div>
-                    <!-- Duplicate for infinite loop effect -->
                     <div class="slider-item" style="background-image: url('FixPlus_20260522_015636857.jpg');">
                         <span class="text-[10px] font-bold tracking-wider uppercase bg-black/80 px-3 py-1.5 rounded text-amber-400 border border-amber-500/20 relative z-20">Luxury Room</span>
                     </div>
@@ -348,7 +352,6 @@
                 <p>Traditional deep stretch therapy.<br>العلاج التقليدي للتمدد العميق.</p>
                 <div class="price-btn">150 SR / 40 MINS</div>
             </div>
-
             <div class="service-card" onclick="openBookingModal('Swedish Massage', '150 SR / 40 MINS')">
                 <i class="fas fa-spa"></i>
                 <h3>Swedish Massage</h3>
@@ -356,7 +359,6 @@
                 <p>Gentle strokes for relaxation.<br>ضربات لطيفة للاسترخاء.</p>
                 <div class="price-btn">150 SR / 40 MINS</div>
             </div>
-
             <div class="service-card" onclick="openBookingModal('Oil Massage', '150 SR / 40 MINS')">
                 <i class="fas fa-droplet"></i>
                 <h3>Oil Massage</h3>
@@ -364,7 +366,6 @@
                 <p>Full body calming massage.<br>تدليك مهدئ للجسم بالكامل.</p>
                 <div class="price-btn">150 SR / 40 MINS</div>
             </div>
-
             <div class="service-card" onclick="openBookingModal('Moroccan Bath', '150 SR / 40 MINS')">
                 <i class="fas fa-bath"></i>
                 <h3>Moroccan Bath</h3>
@@ -372,7 +373,6 @@
                 <p>Traditional skin cleansing.<br>تنظيف البشرة التقليدي.</p>
                 <div class="price-btn">150 SR / 40 MINS</div>
             </div>
-
             <div class="service-card" onclick="openBookingModal('Shaving Service', 'FULL CARE')">
                 <i class="fas fa-razor"></i>
                 <h3>Shaving (On Demand)</h3>
@@ -380,7 +380,6 @@
                 <p>Clean and professional grooming services including Full Body Shaving, Bikini, and Underarm cleaning.<br>خدمات الحلاقة والنظافة الشخصية الاحترافية.</p>
                 <div class="price-btn">FULL CARE</div>
             </div>
-
             <div class="service-card premium-card" onclick="openBookingModal('PREMIUM PACKAGE', '450 SR / FULL CARE')">
                 <i class="fas fa-crown"></i>
                 <h3>PREMIUM PACKAGE</h3>
@@ -389,9 +388,8 @@
                 <div class="price-btn">450 SR / FULL CARE</div>
             </div>
         </div>
-       
     </main>
-     
+
     <!-- STATS FEATURE -->
     <div class="w-full max-w-md mx-auto mb-12 text-center bg-black/70 backdrop-blur-md p-6 rounded-2xl border border-zinc-800 shadow-2xl relative z-20">
         <div class="flex justify-center items-center gap-4 mb-4">
@@ -419,35 +417,29 @@
     <!-- BOOKING MODAL -->
     <div id="bookingModal" class="hidden fixed inset-0 bg-black/80 backdrop-blur-md flex items-center justify-center p-4 z-50">
         <div class="w-full max-w-md bg-zinc-950 border border-[#b38f24] rounded-3xl p-6 relative shadow-2xl">
-            <button onclick="closeBookingModal()" class="absolute top-4 right-4 text-zinc-400 hover:text-white text-xl font-bold bg-zinc-900 w-8 h-8 rounded-full flex items-center justify-center border border-zinc-800">&times;</button>
-            
+            <button type="button" onclick="closeBookingModal()" class="absolute top-4 right-4 text-zinc-400 hover:text-white text-xl font-bold bg-zinc-900 w-8 h-8 rounded-full flex items-center justify-center border border-zinc-800">&times;</button>
             <div class="text-center mb-6">
                 <span class="text-[10px] tracking-widest text-amber-400 uppercase font-bold block mb-1">You Selected</span>
                 <h3 id="modalServiceName" class="luxury-font text-xl font-bold text-white uppercase tracking-wider">Thai Massage</h3>
                 <p id="modalServicePrice" class="text-xs text-zinc-400 mt-1 font-semibold">150 SR / 40 MINS</p>
             </div>
-
             <div id="optionsContainer" class="space-y-3">
                 <p class="text-center text-[11px] text-zinc-400 uppercase tracking-widest mb-4">How do you prefer to book?</p>
-                
-                <button onclick="handleOptionAction('chat')" class="w-full bg-emerald-600/10 hover:bg-emerald-600/20 border border-emerald-500/50 text-emerald-400 rounded-xl p-4 flex items-center justify-between font-bold text-sm transition-all group">
+                <button type="button" onclick="handleOptionAction('chat')" class="w-full bg-emerald-600/10 hover:bg-emerald-600/20 border border-emerald-500/50 text-emerald-400 rounded-xl p-4 flex items-center justify-between font-bold text-sm transition-all group">
                     <span class="flex items-center gap-3 uppercase text-[12px]"><i class="fa-brands fa-whatsapp text-xl"></i> Chat via WhatsApp</span>
                     <i class="fa-solid fa-chevron-right text-xs group-hover:translate-x-1 transition-transform"></i>
                 </button>
-
-                <button onclick="handleOptionAction('call')" class="w-full bg-sky-600/10 hover:bg-sky-600/20 border border-sky-500/50 text-sky-400 rounded-xl p-4 flex items-center justify-between font-bold text-sm transition-all group">
+                <button type="button" onclick="handleOptionAction('call')" class="w-full bg-sky-600/10 hover:bg-sky-600/20 border border-sky-500/50 text-sky-400 rounded-xl p-4 flex items-center justify-between font-bold text-sm transition-all group">
                     <span class="flex items-center gap-3 uppercase text-[12px]"><i class="fa-solid fa-phone text-lg"></i> Direct Local Call</span>
                     <i class="fa-solid fa-chevron-right text-xs group-hover:translate-x-1 transition-transform"></i>
                 </button>
-
-                <button onclick="handleOptionAction('form')" class="w-full bg-amber-500/10 hover:bg-amber-500/20 border border-amber-500/50 text-amber-400 rounded-xl p-4 flex items-center justify-between font-bold text-sm transition-all group">
+                <button type="button" onclick="handleOptionAction('form')" class="w-full bg-amber-500/10 hover:bg-amber-500/20 border border-amber-500/50 text-amber-400 rounded-xl p-4 flex items-center justify-between font-bold text-sm transition-all group">
                     <span class="flex items-center gap-3 uppercase text-[12px]"><i class="fa-solid fa-calendar-days text-lg"></i> Fill out Booking Form</span>
                     <i class="fa-solid fa-chevron-right text-xs group-hover:translate-x-1 transition-transform"></i>
                 </button>
             </div>
-
             <div id="formContainer" class="hidden">
-                <button onclick="backToOptions()" class="text-[10px] text-amber-400 hover:underline uppercase tracking-widest font-semibold mb-4 flex items-center gap-1">
+                <button type="button" onclick="backToOptions()" class="text-[10px] text-amber-400 hover:underline uppercase tracking-widest font-semibold mb-4 flex items-center gap-1">
                     <i class="fa-solid fa-arrow-left"></i> Back to options
                 </button>
                 <form id="internalBookingForm" onsubmit="submitFormBooking(event)" class="space-y-3">
@@ -483,7 +475,6 @@
             <span id="bubbleTypewriter" class="typewriter-cursor"></span>
             <div class="absolute bottom-[-6px] right-5 w-3 h-3 bg-zinc-950 border-r border-b gold-border rotate-45"></div>
         </div>
-
         <div id="chatBox" class="hidden w-80 bg-zinc-950 border gold-border rounded-2xl shadow-2xl overflow-hidden mb-4 transition-all duration-300">
             <div class="gold-bg p-4 flex items-center justify-between text-black">
                 <div class="flex items-center space-x-3">
@@ -493,17 +484,14 @@
                         <p class="text-[9px] font-medium opacity-75">Direct to WhatsApp • Fast Response</p>
                     </div>
                 </div>
-                <button onclick="toggleChat()" class="text-black font-bold text-lg hover:opacity-60 px-2">×</button>
+                <button type="button" onclick="toggleChat()" class="text-black font-bold text-lg hover:opacity-60 px-2">×</button>
             </div>
-            
             <div class="p-5 space-y-4 bg-zinc-900/90 backdrop-blur">
                 <div class="space-y-1">
                     <label class="text-[10px] uppercase tracking-widest text-zinc-400">Anong maitutulong namin sa iyo?</label>
-                    <textarea id="custCustomMessage" rows="3" placeholder="I-type rito ang iyong katanungan o gustong i-book..." 
-                              class="w-full bg-zinc-950 border border-zinc-800 text-white p-3 rounded-xl text-xs focus:outline-none focus:border-amber-400 resize-none"></textarea>
+                    <textarea id="custCustomMessage" rows="3" placeholder="I-type rito ang iyong katanungan o gustong i-book..." class="w-full bg-zinc-950 border border-zinc-800 text-white p-3 rounded-xl text-xs focus:outline-none focus:border-amber-400 resize-none"></textarea>
                 </div>
-                <button onclick="sendDirectToWhatsApp()" 
-                        class="w-full gold-bg text-black text-xs font-bold uppercase tracking-widest py-3 rounded-xl hover:opacity-90 transition-all block text-center cursor-pointer">
+                <button type="button" onclick="sendDirectToWhatsApp()" class="w-full gold-bg text-black text-xs font-bold uppercase tracking-widest py-3 rounded-xl hover:opacity-90 transition-all block text-center cursor-pointer">
                     Send to WhatsApp →
                 </button>
             </div>
@@ -511,8 +499,7 @@
                 Your message will automatically mirror on WhatsApp
             </div>
         </div>
-
-        <button onclick="toggleChat()" aria-label="Open Live Chat" class="w-14 h-14 bg-zinc-950 border gold-border text-amber-400 rounded-full flex items-center justify-center shadow-2xl hover:scale-110 transition-transform relative">
+        <button type="button" onclick="toggleChat()" aria-label="Open Live Chat" class="w-14 h-14 bg-zinc-950 border gold-border text-amber-400 rounded-full flex items-center justify-center shadow-2xl hover:scale-110 transition-transform relative">
             <span class="absolute top-0 right-0 flex h-3 w-3">
                 <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-amber-400 opacity-75"></span>
                 <span class="relative inline-flex rounded-full h-3 w-3 bg-amber-500"></span>
@@ -527,17 +514,15 @@
         let selectedPrice = '';
         const whatsappNumber = "966560958973";
 
-        // TYPEWRITER EFFECT FOR BUBBLE
         const phrases = ["Welcome to COLA Spa! ✨", "Book your relaxation now.", "Filipino Certified Therapists 🇵🇭"];
         let phraseIdx = 0;
         let letterIdx = 0;
         let currentPhrase = "";
         let isDeleting = false;
-        
+
         function typeEffect() {
             const bubble = document.getElementById("bubbleTypewriter");
             if (!bubble) return;
-            
             if (isDeleting) {
                 currentPhrase = phrases[phraseIdx].substring(0, letterIdx - 1);
                 letterIdx--;
@@ -545,30 +530,26 @@
                 currentPhrase = phrases[phraseIdx].substring(0, letterIdx + 1);
                 letterIdx++;
             }
-            
             bubble.textContent = currentPhrase;
-            
             let speed = isDeleting ? 50 : 100;
             if (!isDeleting && currentPhrase === phrases[phraseIdx]) {
-                speed = 2000; // Stay
+                speed = 2000;
                 isDeleting = true;
             } else if (isDeleting && currentPhrase === "") {
                 isDeleting = false;
                 phraseIdx = (phraseIdx + 1) % phrases.length;
                 speed = 500;
             }
-            
             setTimeout(typeEffect, speed);
         }
+
         document.addEventListener("DOMContentLoaded", typeEffect);
 
-        // MODAL HANDLERS
         function openBookingModal(serviceName, price) {
             selectedService = serviceName;
             selectedPrice = price;
             document.getElementById("modalServiceName").innerText = serviceName;
             document.getElementById("modalServicePrice").innerText = price;
-            
             document.getElementById("optionsContainer").classList.remove("hidden");
             document.getElementById("formContainer").classList.add("hidden");
             document.getElementById("bookingModal").classList.remove("hidden");
@@ -601,20 +582,17 @@
             const phone = document.getElementById("formCustPhone").value;
             const date = document.getElementById("formCustDate").value;
             const time = document.getElementById("formCustTime").value;
-
             const textMessage = `*NEW BOOKING APPOINTMENT*\n\n` +
-                                `*Service:* ${selectedService}\n` +
-                                `*Price:* ${selectedPrice}\n` +
-                                `*Customer Name:* ${name}\n` +
-                                `*Phone Number:* ${phone}\n` +
-                                `*Preferred Date:* ${date}\n` +
-                                `*Preferred Time:* ${time}`;
-
+                `*Service:* ${selectedService}\n` +
+                `*Price:* ${selectedPrice}\n` +
+                `*Customer Name:* ${name}\n` +
+                `*Phone Number:* ${phone}\n` +
+                `*Preferred Date:* ${date}\n` +
+                `*Preferred Time:* ${time}`;
             window.open(`https://wa.me/${whatsappNumber}?text=${encodeURIComponent(textMessage)}`, '_blank');
             closeBookingModal();
         }
 
-        // CHATBOX TOGGLE
         function toggleChat() {
             const chatBox = document.getElementById("chatBox");
             chatBox.classList.toggle("hidden");
@@ -622,7 +600,7 @@
 
         function sendDirectToWhatsApp() {
             const msg = document.getElementById("custCustomMessage").value;
-            if(!msg.disabled && msg.trim() !== "") {
+            if (!msg.disabled && msg.trim() !== "") {
                 window.open(`https://wa.me/${whatsappNumber}?text=${encodeURIComponent(msg)}`, '_blank');
             } else {
                 window.open(`https://wa.me/${whatsappNumber}?text=Hi%20COLA%20Wellness!`, '_blank');
