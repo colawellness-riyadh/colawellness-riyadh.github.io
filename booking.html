@@ -11,7 +11,7 @@
     <meta property="og:type" content="website">
     <meta property="og:title" content="COLA Wellness Center | Riyadh">
     <meta property="og:description" content="Experience premium relaxation at COLA Wellness Center in Riyadh. Luxury Cave & Wellness Suite offering world-class therapeutic massage and premium Moroccan bath treatments.">
-    <meta property="og:url" content="https://cola-wellness.vercel.app/">
+    <meta property="og:url" content="https://colawellness-riyadh.github.io/booking.html">
     <meta property="og:site_name" content="COLA Wellness Center">
     <meta property="fb:app_id" content="1642501186769355" />
 
@@ -25,21 +25,18 @@
     <meta name="twitter:description" content="Experience premium relaxation at COLA Wellness Center in Riyadh. Luxury Cave & Wellness Suite.">
     <meta name="twitter:image" content="https://cola-wellness.vercel.app/og-image.jpg">
 
-    <link class="icon" type="image/png" href="https://cola-wellness.vercel.app/colalogo.png">
-    <link class="apple-touch-icon" href="https://cola-wellness.vercel.app/colalogo.png">
     <link rel="icon" type="image/png" href="colalogo.png">
     <link rel="shortcut icon" type="image/png" href="colalogo.png">
+    <link rel="apple-touch-icon" href="colalogo.png">
 
     <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-EFW8MEVHZ3">
-</script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-EFW8MEVHZ3');
-</script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-EFW8MEVHZ3"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-EFW8MEVHZ3');
+    </script>
 
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -61,7 +58,6 @@
             color: #E5E5E5;
             overflow-x: hidden;
             margin: 0;
-            user-select: none;
         }
         .luxury-font {
             font-family: 'Cinzel', serif;
@@ -255,8 +251,6 @@
             background: linear-gradient(to top, rgba(0,0,0,0.8) 0%, transparent 60%);
             z-index: 1;
         }
-
-        @media print { body { display: none !important; } }
     </style>
 </head>
 <body class="min-h-screen flex flex-col justify-between relative">
@@ -278,7 +272,7 @@
                 </div>
             </div>
             <div class="flex md:hidden items-center space-x-2">
-                <a href="https://wa.me/966560958973" class="p-2 bg-emerald-600/20 border border-emerald-500/40 text-emerald-400 rounded-lg active:bg-emerald-600/40" aria-label="Chat on WhatsApp">
+                <a href="https://wa.me/966560958973" target="_blank" rel="noopener noreferrer" class="p-2 bg-emerald-600/20 border border-emerald-500/40 text-emerald-400 rounded-lg active:bg-emerald-600/40" aria-label="Chat on WhatsApp">
                     <i class="fa-brands fa-whatsapp text-lg"></i>
                 </a>
             </div>
@@ -289,8 +283,8 @@
             <a href="servicemenu.html" class="hover:text-amber-400 whitespace-nowrap transition-colors">Service Menu</a>
             <a href="promotion.html" class="hover:text-amber-400 whitespace-nowrap transition-colors">Event/Promotion</a>
             <a href="location.html" class="hover:text-amber-400 whitespace-nowrap transition-colors">Location</a>
-            <a href="https://www.facebook.com/sweetcola31/" target="_blank" class="hover:text-amber-400 whitespace-nowrap transition-colors">Facebook</a>
-            <a href="https://g.page/r/CbAoACwjDz6lEBM/review" target="_blank" class="hover:text-amber-400 whitespace-nowrap transition-colors">Rate/Review</a>
+            <a href="https://www.facebook.com/sweetcola31/" target="_blank" rel="noopener noreferrer" class="hover:text-amber-400 whitespace-nowrap transition-colors">Facebook</a>
+            <a href="https://g.page/r/CbAoACwjDz6lEBM/review" target="_blank" rel="noopener noreferrer" class="hover:text-amber-400 whitespace-nowrap transition-colors">Rate/Review</a>
             <a href="about.html" class="hover:text-amber-400 whitespace-nowrap transition-colors">About</a>
             <a href="booking.html" class="hover:text-amber-400 text-amber-400 font-semibold whitespace-nowrap transition-colors">Book Now</a>
         </nav>
@@ -486,7 +480,7 @@
                         <p class="text-[9px] font-medium opacity-75">Direct to WhatsApp • Fast Response</p>
                     </div>
                 </div>
-                <button type="button" onclick="toggleChat()" class="text-black font-bold text-lg hover:opacity-60 px-2">×</button>
+                <button type="button" onclick="toggleChat()" class="text-black font-bold text-lg hover:opacity-60 px-2">&times;</button>
             </div>
             <div class="p-5 space-y-4 bg-zinc-900/90 backdrop-blur">
                 <div class="space-y-1">
@@ -494,7 +488,7 @@
                     <textarea id="custCustomMessage" rows="3" placeholder="I-type rito ang iyong katanungan o gustong i-book..." class="w-full bg-zinc-950 border border-zinc-800 text-white p-3 rounded-xl text-xs focus:outline-none focus:border-amber-400 resize-none"></textarea>
                 </div>
                 <button type="button" onclick="sendDirectToWhatsApp()" class="w-full gold-bg text-black text-xs font-bold uppercase tracking-widest py-3 rounded-xl hover:opacity-90 transition-all block text-center cursor-pointer">
-                    Send to WhatsApp →
+                    Send to WhatsApp &rarr;
                 </button>
             </div>
             <div class="p-2 text-center text-[8px] text-zinc-600 bg-zinc-950 border-t border-zinc-900">
@@ -510,6 +504,11 @@
         </button>
     </div>
 
+    <footer class="w-full py-4 text-center text-[10px] text-zinc-500 border-t border-zinc-900/50 bg-black/80 backdrop-blur-sm relative z-10">
+        <p class="tracking-widest luxury-font mb-1">&copy; 2026 COLA PROFESSIONAL WELLNESS CENTER</p>
+        <p class="font-light text-zinc-600">Licensed in Riyadh, Kingdom of Saudi Arabia</p>
+    </footer>
+
     <!-- JAVASCRIPT SYSTEM -->
     <script>
         let selectedService = '';
@@ -521,6 +520,15 @@
         let letterIdx = 0;
         let currentPhrase = "";
         let isDeleting = false;
+
+        function pushBookingEvent(eventName, extraData) {
+            window.dataLayer = window.dataLayer || [];
+            window.dataLayer.push(Object.assign({
+                event: eventName,
+                service_name: selectedService,
+                service_price: selectedPrice
+            }, extraData || {}));
+        }
 
         function typeEffect() {
             const bubble = document.getElementById("bubbleTypewriter");
@@ -550,6 +558,7 @@
         function openBookingModal(serviceName, price) {
             selectedService = serviceName;
             selectedPrice = price;
+            pushBookingEvent('select_service_modal', { service_name: serviceName, service_price: price });
             document.getElementById("modalServiceName").innerText = serviceName;
             document.getElementById("modalServicePrice").innerText = price;
             document.getElementById("optionsContainer").classList.remove("hidden");
@@ -563,11 +572,14 @@
 
         function handleOptionAction(type) {
             if (type === 'chat') {
+                pushBookingEvent('whatsapp_click', { booking_channel: 'modal_whatsapp' });
                 const message = `Hello COLA Wellness, I want to book ${selectedService} (${selectedPrice}).`;
-                window.open(`https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`, '_blank');
+                window.open(`https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`, '_blank', 'noopener,noreferrer');
             } else if (type === 'call') {
-                window.open(`tel:+${whatsappNumber}`);
+                pushBookingEvent('conversion_click', { booking_channel: 'modal_call' });
+                window.location.href = `tel:+${whatsappNumber}`;
             } else if (type === 'form') {
+                pushBookingEvent('open_booking_form', { booking_channel: 'modal_form' });
                 document.getElementById("optionsContainer").classList.add("hidden");
                 document.getElementById("formContainer").classList.remove("hidden");
             }
@@ -580,10 +592,11 @@
 
         function submitFormBooking(e) {
             e.preventDefault();
-            const name = document.getElementById("formCustName").value;
-            const phone = document.getElementById("formCustPhone").value;
+            const name = document.getElementById("formCustName").value.trim();
+            const phone = document.getElementById("formCustPhone").value.trim();
             const date = document.getElementById("formCustDate").value;
             const time = document.getElementById("formCustTime").value;
+            pushBookingEvent('submit_booking_form', { booking_channel: 'form_whatsapp', preferred_date: date, preferred_time: time });
             const textMessage = `*NEW BOOKING APPOINTMENT*\n\n` +
                 `*Service:* ${selectedService}\n` +
                 `*Price:* ${selectedPrice}\n` +
@@ -591,22 +604,29 @@
                 `*Phone Number:* ${phone}\n` +
                 `*Preferred Date:* ${date}\n` +
                 `*Preferred Time:* ${time}`;
-            window.open(`https://wa.me/${whatsappNumber}?text=${encodeURIComponent(textMessage)}`, '_blank');
+            window.open(`https://wa.me/${whatsappNumber}?text=${encodeURIComponent(textMessage)}`, '_blank', 'noopener,noreferrer');
             closeBookingModal();
         }
 
         function toggleChat() {
             const chatBox = document.getElementById("chatBox");
+            const marketingBubble = document.getElementById("marketingBubble");
             chatBox.classList.toggle("hidden");
+            if (marketingBubble) {
+                marketingBubble.classList.toggle("hidden", !chatBox.classList.contains("hidden"));
+            }
+            if (!chatBox.classList.contains("hidden")) {
+                const input = document.getElementById("custCustomMessage");
+                if (input) input.focus();
+            }
         }
 
         function sendDirectToWhatsApp() {
-            const msg = document.getElementById("custCustomMessage").value;
-            if (!msg.disabled && msg.trim() !== "") {
-                window.open(`https://wa.me/${whatsappNumber}?text=${encodeURIComponent(msg)}`, '_blank');
-            } else {
-                window.open(`https://wa.me/${whatsappNumber}?text=Hi%20COLA%20Wellness!`, '_blank');
-            }
+            const msgEl = document.getElementById("custCustomMessage");
+            const msg = msgEl && !msgEl.disabled ? msgEl.value.trim() : "";
+            pushBookingEvent('whatsapp_click', { booking_channel: 'floating_chat' });
+            const textToSend = msg !== "" ? msg : "Hi COLA Wellness!";
+            window.open(`https://wa.me/${whatsappNumber}?text=${encodeURIComponent(textToSend)}`, '_blank', 'noopener,noreferrer');
         }
     </script>
 </body>
