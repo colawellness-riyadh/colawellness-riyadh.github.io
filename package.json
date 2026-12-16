@@ -1,0 +1,23 @@
+{
+  "name": "cola-wellness-riyadh",
+  "version": "1.0.0",
+  "description": "COLA Wellness Center - Premium wellness and spa services in Riyadh",
+  "main": "index.html",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/colawellness-riyadh/colawellness-riyadh.github.io.git"
+  },
+  "keywords": ["wellness", "spa", "riyadh", "massage"],
+  "author": "COLA Wellness Center",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/colawellness-riyadh/colawellness-riyadh.github.io/issues"
+  },
+  "homepage": "https://github.com/colawellness-riyadh/colawellness-riyadh.github.io#readme",
+  "dependencies": {
+    "@vercel/speed-insights": "^2.1.1"
+  }
+}
