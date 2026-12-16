@@ -5,14 +5,14 @@
     <meta name="facebook-domain-verification" content="j1hs2sma5d6pexpwbskfn273llij3x" />
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Experience premium relaxation at COLA Wellness Center in Riyadh. Luxury Cave & Wellness Suite offering world-class therapeutic massage and premium Moroccan bath treatments by certified professional therapists from the Philippines.">
-    <title>COLA Wellness Center | Riyadh</title>
+    <meta name="description" content="Experience premium relaxation at Sweet Cola Massage In Riyadh. Luxury Cave & Wellness Suite offering world-class therapeutic massage and premium Moroccan bath treatments by certified professional therapists from the Philippines.">
+    <title>Sweet Cola Massage In Riyadh</title>
 
     <meta property="og:type" content="website">
-    <meta property="og:title" content="COLA Wellness Center | Riyadh">
-    <meta property="og:description" content="Experience premium relaxation at COLA Wellness Center in Riyadh. Luxury Cave & Wellness Suite offering world-class therapeutic massage and premium Moroccan bath treatments.">
+    <meta property="og:title" content="Sweet Cola Massage In Riyadh">
+    <meta property="og:description" content="Experience premium relaxation at Sweet Cola Massage In Riyadh. Luxury Cave & Wellness Suite offering world-class therapeutic massage and premium Moroccan bath treatments.">
     <meta property="og:url" content="https://colawellness-riyadh.github.io/booking.html">
-    <meta property="og:site_name" content="COLA Wellness Center">
+    <meta property="og:site_name" content="Sweet Cola Massage In Riyadh">
     <meta property="fb:app_id" content="1642501186769355" />
 
     <meta property="og:image" content="https://cola-wellness.vercel.app/og-image.jpg">
@@ -21,8 +21,8 @@
     <meta property="og:image:type" content="image/jpeg">
 
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="COLA Wellness Center | Riyadh">
-    <meta name="twitter:description" content="Experience premium relaxation at COLA Wellness Center in Riyadh. Luxury Cave & Wellness Suite.">
+    <meta name="twitter:title" content="Sweet Cola Massage In Riyadh">
+    <meta name="twitter:description" content="Experience premium relaxation at Sweet Cola Massage In Riyadh. Luxury Cave & Wellness Suite.">
     <meta name="twitter:image" content="https://cola-wellness.vercel.app/og-image.jpg">
 
     <link rel="icon" type="image/png" href="colalogo.png">
@@ -279,10 +279,10 @@
     <header class="w-full py-4 px-4 md:px-12 flex flex-col md:flex-row justify-between items-center bg-black/80 backdrop-blur-md border-b border-zinc-800/50 sticky top-0 z-50 gap-4 md:gap-0">
         <div class="w-full md:w-auto flex justify-between items-center">
             <div class="flex items-center space-x-2 md:space-x-3">
-                <img src="colalogo.png" alt="COLA Logo" class="w-10 h-10 md:w-12 md:h-12 object-contain rounded-full border border-amber-500/30">
+                <img src="colalogo.png" alt="Sweet Cola Massage Logo" class="w-10 h-10 md:w-12 md:h-12 object-contain rounded-full border border-amber-500/30">
                 <div class="flex flex-col">
-                    <span class="luxury-font text-lg md:text-2xl font-bold tracking-widest gold-text leading-none">COLA</span>
-                    <span class="text-[7px] md:text-[8px] tracking-[0.25em] text-zinc-400 mt-1 uppercase font-light">Wellness Center</span>
+                    <span class="luxury-font text-lg md:text-2xl font-bold tracking-widest gold-text leading-none">SWEET COLA</span>
+                    <span class="text-[7px] md:text-[8px] tracking-[0.25em] text-zinc-400 mt-1 uppercase font-light">Massage In Riyadh</span>
                 </div>
             </div>
             <div class="flex md:hidden items-center space-x-2">
@@ -519,7 +519,7 @@
     </div>
 
     <footer class="w-full py-4 text-center text-[10px] text-zinc-500 border-t border-zinc-900/50 bg-black/80 backdrop-blur-sm relative z-10">
-        <p class="tracking-widest luxury-font mb-1">&copy; 2026 COLA PROFESSIONAL WELLNESS CENTER</p>
+        <p class="tracking-widest luxury-font mb-1">&copy; 2026 SWEET COLA MASSAGE IN RIYADH</p>
         <p class="font-light text-zinc-600">Licensed in Riyadh, Kingdom of Saudi Arabia</p>
     </footer>
 
@@ -529,7 +529,7 @@
         let selectedPrice = '';
         const whatsappNumber = "966560958973";
 
-        const phrases = ["Welcome to COLA Spa! ✨", "Book your relaxation now.", "Filipino Certified Therapists 🇵🇭"];
+        const phrases = ["Welcome to Sweet Cola Massage! ✨", "Book your relaxation now.", "Filipino Certified Therapists 🇵🇭"];
         let phraseIdx = 0;
         let letterIdx = 0;
         let currentPhrase = "";
@@ -587,7 +587,7 @@
         function handleOptionAction(type) {
             if (type === 'chat') {
                 pushBookingEvent('whatsapp_click', { booking_channel: 'modal_whatsapp' });
-                const message = `Hello COLA Wellness, I want to book ${selectedService} (${selectedPrice}).`;
+                const message = `Hello Sweet Cola Massage In Riyadh, I want to book ${selectedService} (${selectedPrice}).`;
                 window.open(`https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`, '_blank', 'noopener,noreferrer');
             } else if (type === 'call') {
                 pushBookingEvent('conversion_click', { booking_channel: 'modal_call' });
@@ -639,7 +639,7 @@
             const msgEl = document.getElementById("custCustomMessage");
             const msg = msgEl && !msgEl.disabled ? msgEl.value.trim() : "";
             pushBookingEvent('whatsapp_click', { booking_channel: 'floating_chat' });
-            const textToSend = msg !== "" ? msg : "Hi COLA Wellness!";
+            const textToSend = msg !== "" ? msg : "Hi Sweet Cola Massage In Riyadh!";
             window.open(`https://wa.me/${whatsappNumber}?text=${encodeURIComponent(textToSend)}`, '_blank', 'noopener,noreferrer');
         }
     </script>
