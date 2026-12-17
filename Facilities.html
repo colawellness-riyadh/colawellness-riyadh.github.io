@@ -67,11 +67,11 @@
             background-size: cover;
             background-position: center;
             opacity: 0;
-            filter: brightness(0.30) contrast(1.05) saturate(0.85); /* Medyo mas madilim para lumutang ang gold text at nakakarelax sa mata */
+            filter: brightness(0.30) contrast(1.05) saturate(0.85); /* Slightly darker so the gold text stands out */
             animation: natureSlideshow 24s linear infinite;
         }
 
-        /* Pagkakasunod-sunod ng mga slides (4 slides, tig-6 na segundo bawat isa) */
+        /* Slide sequence (4 slides, 6 seconds each) */
         .slide:nth-child(1) {
             background-image: url('https://images.unsplash.com/photo-1441974231531-c6227db76b6e?q=80&w=1920'); /* Relaxing Forest/Sunshine */
             animation-delay: 0s;
@@ -94,7 +94,7 @@
             0% { opacity: 0; transform: scale(1); }
             4% { opacity: 1; }
             25% { opacity: 1; }
-            29% { opacity: 0; transform: scale(1.04); } /* May banayad na zoom-in effect para mas maging buhay ang nature vibe */
+            29% { opacity: 0; transform: scale(1.04); } /* Subtle zoom-in effect */
             100% { opacity: 0; }
         }
 
@@ -169,6 +169,7 @@
       window.si = window.si || function () { (window.siq = window.siq || []).push(arguments); };
     </script>
     <script defer src="/_vercel/speed-insights/script.js"></script>
+    <script src="lang.js"></script>
 </head>
 <body class="min-h-screen flex flex-col justify-between relative">
 
@@ -377,8 +378,8 @@
             
             <div class="p-5 space-y-4 bg-zinc-900/90 backdrop-blur">
                 <div class="space-y-1">
-                    <label class="text-[10px] uppercase tracking-widest text-zinc-400">Anong maitutulong namin sa iyo?</label>
-                    <textarea id="custCustomMessage" rows="3" placeholder="I-type rito ang iyong katanungan tungkol sa aming packages..." 
+                    <label class="text-[10px] uppercase tracking-normal text-zinc-400" dir="rtl">كيف يمكننا مساعدتك؟</label>
+                    <textarea id="custCustomMessage" rows="3" dir="auto" placeholder="اكتب استفسارك عن باقاتنا هنا..." 
                               class="w-full bg-zinc-950 border border-zinc-800 text-white p-3 rounded-xl text-xs focus:outline-none focus:border-amber-400 resize-none"></textarea>
                 </div>
                 <button onclick="sendDirectToWhatsApp()" 
@@ -426,7 +427,7 @@
         const bubbleElement = document.getElementById("bubbleTypewriter");
 
         function loopTypewriter() {
-            const currentPhrase = phrases[phraseIndex];
+            const currentPhrase = siteT(phrases[phraseIndex]);
 
             if (isDeleting) {
                 bubbleElement.innerHTML = currentPhrase.substring(0, characterIndex - 1);

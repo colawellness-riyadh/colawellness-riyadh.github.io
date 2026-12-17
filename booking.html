@@ -261,6 +261,7 @@
       window.si = window.si || function () { (window.siq = window.siq || []).push(arguments); };
     </script>
     <script defer src="/_vercel/speed-insights/script.js"></script>
+    <script src="lang.js"></script>
 </head>
 <body class="min-h-screen flex flex-col justify-between relative">
     <div class="slideshow-container">
@@ -514,8 +515,8 @@
             </div>
             <div class="p-5 space-y-4 bg-zinc-900/90 backdrop-blur">
                 <div class="space-y-1">
-                    <label class="text-[10px] uppercase tracking-widest text-zinc-400">Anong maitutulong namin sa iyo?</label>
-                    <textarea id="custCustomMessage" rows="3" placeholder="I-type rito ang iyong katanungan o gustong i-book..." class="w-full bg-zinc-950 border border-zinc-800 text-white p-3 rounded-xl text-xs focus:outline-none focus:border-amber-400 resize-none"></textarea>
+                    <label class="text-[10px] uppercase tracking-normal text-zinc-400" dir="rtl">كيف يمكننا مساعدتك؟</label>
+                    <textarea id="custCustomMessage" rows="3" dir="auto" placeholder="اكتب استفسارك أو الخدمة التي ترغب بحجزها هنا..." class="w-full bg-zinc-950 border border-zinc-800 text-white p-3 rounded-xl text-xs focus:outline-none focus:border-amber-400 resize-none"></textarea>
                 </div>
                 <button type="button" onclick="sendDirectToWhatsApp()" class="w-full gold-bg text-black text-xs font-bold uppercase tracking-widest py-3 rounded-xl hover:opacity-90 transition-all block text-center cursor-pointer">
                     Send to WhatsApp &rarr;
@@ -564,15 +565,15 @@
             const bubble = document.getElementById("bubbleTypewriter");
             if (!bubble) return;
             if (isDeleting) {
-                currentPhrase = phrases[phraseIdx].substring(0, letterIdx - 1);
+                currentPhrase = siteT(phrases[phraseIdx]).substring(0, letterIdx - 1);
                 letterIdx--;
             } else {
-                currentPhrase = phrases[phraseIdx].substring(0, letterIdx + 1);
+                currentPhrase = siteT(phrases[phraseIdx]).substring(0, letterIdx + 1);
                 letterIdx++;
             }
             bubble.textContent = currentPhrase;
             let speed = isDeleting ? 50 : 100;
-            if (!isDeleting && currentPhrase === phrases[phraseIdx]) {
+            if (!isDeleting && currentPhrase === siteT(phrases[phraseIdx])) {
                 speed = 2000;
                 isDeleting = true;
             } else if (isDeleting && currentPhrase === "") {

@@ -155,6 +155,7 @@
       window.si = window.si || function () { (window.siq = window.siq || []).push(arguments); };
     </script>
     <script defer src="/_vercel/speed-insights/script.js"></script>
+    <script src="lang.js"></script>
 </head>
 <body class="min-h-screen flex flex-col justify-between relative">
 
@@ -361,8 +362,8 @@
             
             <div class="p-5 space-y-4 bg-zinc-900/90 backdrop-blur">
                 <div class="space-y-1">
-                    <label class="text-[10px] uppercase tracking-widest text-zinc-400">Anong maitutulong namin sa iyo?</label>
-                    <textarea id="custCustomMessage" rows="3" placeholder="I-type rito ang iyong katanungan tungkol sa aming packages..." 
+                    <label class="text-[10px] uppercase tracking-normal text-zinc-400" dir="rtl">كيف يمكننا مساعدتك؟</label>
+                    <textarea id="custCustomMessage" rows="3" dir="auto" placeholder="اكتب استفسارك عن باقاتنا هنا..." 
                               class="w-full bg-zinc-950 border border-zinc-800 text-white p-3 rounded-xl text-xs focus:outline-none focus:border-amber-400 resize-none"></textarea>
                 </div>
                 <button onclick="sendDirectToWhatsApp()" 
@@ -410,7 +411,7 @@
         const bubbleElement = document.getElementById("bubbleTypewriter");
 
         function loopTypewriter() {
-            const currentPhrase = phrases[phraseIndex];
+            const currentPhrase = siteT(phrases[phraseIndex]);
 
             if (isDeleting) {
                 bubbleElement.innerHTML = currentPhrase.substring(0, characterIndex - 1);
