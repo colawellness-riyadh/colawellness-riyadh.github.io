@@ -5,13 +5,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Our Exclusive Spa Facilities | Sweet Cola Massage In Riyadh</title>
     
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WSCXV9P2"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-    </script>
+        <!-- Google tag (gtag.js) -->
+   <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WSCXV9P2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
 
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -67,32 +67,34 @@
             background-size: cover;
             background-position: center;
             opacity: 0;
-            filter: brightness(0.30) contrast(1.05) saturate(0.85);
+            filter: brightness(0.30) contrast(1.05) saturate(0.85); /* Slightly darker so the gold text stands out */
             animation: natureSlideshow 24s linear infinite;
         }
 
+        /* Slide sequence (4 slides, 6 seconds each) */
         .slide:nth-child(1) {
-            background-image: url('https://images.unsplash.com/photo-1441974231531-c6227db76b6e?q=80&w=1920');
+            background-image: url('https://images.unsplash.com/photo-1441974231531-c6227db76b6e?q=80&w=1920'); /* Relaxing Forest/Sunshine */
             animation-delay: 0s;
         }
         .slide:nth-child(2) {
-            background-image: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1920');
+            background-image: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1920'); /* Relaxing Ocean Beach */
             animation-delay: 6s;
         }
         .slide:nth-child(3) {
-            background-image: url('https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?q=80&w=1920');
+            background-image: url('https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?q=80&w=1920'); /* Relaxing River/Greenery */
             animation-delay: 12s;
         }
         .slide:nth-child(4) {
-            background-image: url('https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?q=80&w=1920');
+            background-image: url('https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?q=80&w=1920'); /* Relaxing Foggy Mountain/Sunset */
             animation-delay: 18s;
         }
 
+        /* Smooth Crossfade Animation */
         @keyframes natureSlideshow {
             0% { opacity: 0; transform: scale(1); }
             4% { opacity: 1; }
             25% { opacity: 1; }
-            29% { opacity: 0; transform: scale(1.04); }
+            29% { opacity: 0; transform: scale(1.04); } /* Subtle zoom-in effect */
             100% { opacity: 0; }
         }
 
@@ -111,17 +113,11 @@
             width: calc(226px * 14);
             animation: scrollRight 25s linear infinite;
         }
-        .slider-track-left {
-            display: flex;
-            width: calc(226px * 14);
-            animation: scrollLeft 25s linear infinite;
-        }
-
         /* 9:16 VERTICAL WATERMARK COVERS FOR SLIDER FRAMES */
         .slider-item {
             position: relative;
             width: 210px;
-            height: 373px;
+            height: 373px; /* 210x373 follows roughly the 9:16 aspect ratio layout */
             background-color: #18181b;
             border-radius: 12px;
             border: 1px solid rgba(63, 63, 70, 0.5);
@@ -132,11 +128,11 @@
             display: flex;
             align-items: flex-end;
             padding: 12px;
+       
         }
-
-        .slider-track-right:hover,
-        .slider-track-left:hover {
-            animation-play-state: paused;
+        
+         .slider-track-right:hover .slider-track-left:hover {
+            animation-play-state: none;
         }
 
         /* Typewriter Cursor */
@@ -194,7 +190,7 @@
             <a href="https://www.facebook.com/sweetcola31/" target="_blank" class="hover:text-amber-400 active:text-amber-400 focus-visible:text-amber-400 whitespace-nowrap transition-colors">Facebook</a>
             <a href="https://g.page/r/CbAoACwjDz6lEBM/review" target="_blank" class="hover:text-amber-400 active:text-amber-400 focus-visible:text-amber-400 whitespace-nowrap transition-colors">Rate/Review</a>
             <a href="about.html" class="hover:text-amber-400 active:text-amber-400 focus-visible:text-amber-400 whitespace-nowrap transition-colors">About</a>
-            <a href="booking.html" class="hover:text-amber-400 active:text-amber-400 focus-visible:text-amber-400 whitespace-nowrap transition-colors">Book Now</a>
+             <a href="booking.html" class="hover:text-amber-400 active:text-amber-400 focus-visible:text-amber-400 whitespace-nowrap transition-colors">Book Now</a>
         </nav>
 
         <div class="hidden md:block">
@@ -213,9 +209,8 @@
         </p>
     </div>
 
-    <main class="flex-grow w-full max-w-7xl mx-auto flex flex-col gap-10 py-4 px-4 relative z-20 mb-16">
+     <main class="flex-grow w-full max-w-7xl mx-auto flex flex-col gap-10 py-4 px-4 relative z-20 mb-16">
 
-        <!-- First Slider -->
         <div class="w-full flex flex-col gap-2">
             <div class="flex items-center gap-2 px-2 text-zinc-400 text-[10px] tracking-widest uppercase font-semibold">
                 <i class="fa-solid fa-circle-chevron-right text-amber-400 animate-pulse"></i> Premium Relaxation Zones
@@ -244,7 +239,7 @@
                         <span class="text-[9px] font-bold tracking-wider uppercase bg-black/70 px-2.5 py-1 rounded text-amber-400 border border-amber-500/20 relative z-20">Sauna Room</span>
                     </div>
 
-                    <div class="slider-item" style="background-image: url('FixPlus_20260522_015636857.jpg');">
+                   <div class="slider-item" style="background-image: url('FixPlus_20260522_015636857.jpg');">
                         <span class="text-[9px] font-bold tracking-wider uppercase bg-black/70 px-2.5 py-1 rounded text-amber-400 border border-amber-500/20 relative z-20">Luxury Room</span>
                     </div>
                     <div class="slider-item" style="background-image: url('Snapchat-1585899800.jpg');">
@@ -269,33 +264,59 @@
             </div>
         </div>
 
-        <!-- Second Slider (Clean, no logo/label overlays) -->
         <div class="w-full flex flex-col gap-2">
             <div class="flex items-center gap-2 px-2 text-zinc-400 text-[10px] tracking-widest uppercase font-semibold">
                 Exclusive Amenities <i class="fa-solid fa-circle-chevron-left text-amber-400 animate-pulse"></i>
             </div>
             <div class="w-full overflow-hidden bg-black/30 backdrop-blur-xs py-4 rounded-2xl border border-zinc-800/30">
-                <div class="slider-track-left gap-4 px-2">
-                    <div class="slider-item" style="background-image: url('FixPlus_20260510_155748650.jpg');"></div>
-                    <div class="slider-item" style="background-image: url('Gemini_Generated_Image_mng5onmng5onmng5.png');"></div>
-                    <div class="slider-item" style="background-image: url('Gemini_Generated_Image_vxojfyvxojfyvxoj (1) (1).png');"></div>
-                    <div class="slider-item" style="background-image: url('FixPlus_20260510_155553693.jpg');"></div>
-                    <div class="slider-item" style="background-image: url('FixPlus_20260510_155636508.jpg');"></div>
-                    <div class="slider-item" style="background-image: url('FixPlus_20260510_155341453.jpg');"></div>
-                    <div class="slider-item" style="background-image: url('FixPlus_20260510_155714910.jpg');"></div>
-
-                    <div class="slider-item" style="background-image: url('FixPlus_20260510_155748650.jpg');"></div>
-                    <div class="slider-item" style="background-image: url('Gemini_Generated_Image_mng5onmng5onmng5.png');"></div>
-                    <div class="slider-item" style="background-image: url('Gemini_Generated_Image_vxojfyvxojfyvxoj (1) (1).png');"></div>
-                    <div class="slider-item" style="background-image: url('FixPlus_20260510_155553693.jpg');"></div>
-                    <div class="slider-item" style="background-image: url('FixPlus_20260510_155636508.jpg');"></div>
-                    <div class="slider-item" style="background-image: url('FixPlus_20260510_155341453.jpg');"></div>
-                    <div class="slider-item" style="background-image: url('FixPlus_20260510_155714910.jpg');"></div>
+                <div class="slider-track-right gap-4 px-2">
+                   <div class="slider-item" role="img" aria-label="Luxury Cave and Wellness Suite" style="background-image: url('luxury-cave-suite.jpg');">
+                        <span class="text-[10px] font-bold tracking-wider uppercase bg-black/80 px-3 py-1.5 rounded text-amber-400 border border-amber-500/20 relative z-20">Wellness Suite</span>
+                    </div>
+                    <div class="slider-item" role="img" aria-label="Sweet Cola therapist" style="background-image: url('therapist-1.jpg');">
+                        <span class="text-[10px] font-bold tracking-wider uppercase bg-black/80 px-3 py-1.5 rounded text-amber-400 border border-amber-500/20 relative z-20">Our Therapist</span>
+                    </div>
+                    <div class="slider-item" role="img" aria-label="24/7 Executive Sanctuary oils and candles" style="background-image: url('swedish-massage.jpg');">
+                        <span class="text-[10px] font-bold tracking-wider uppercase bg-black/80 px-3 py-1.5 rounded text-amber-400 border border-amber-500/20 relative z-20">Swedish-Massage</span>
+                    </div>
+                    <div class="slider-item" role="img" aria-label="Sweet Cola therapist portrait" style="background-image: url('therapist-2.jpg');">
+                        <span class="text-[10px] font-bold tracking-wider uppercase bg-black/80 px-3 py-1.5 rounded text-amber-400 border border-amber-500/20 relative z-20">Our Therapist</span>
+                    </div>
+                    <div class="slider-item" role="img" aria-label="Luxury room" style="background-image: url('moroccan-bath.jpg');">
+                        <span class="text-[10px] font-bold tracking-wider uppercase bg-black/80 px-3 py-1.5 rounded text-amber-400 border border-amber-500/20 relative z-20">Morrocan Bath</span>
+                    </div>
+                    <div class="slider-item" role="img" aria-label="Moroccan bath" style="background-image: url('E1591FEB-5160-4E55-98DA-8C31C28E9105.jpg');">
+                        <span class="text-[10px] font-bold tracking-wider uppercase bg-black/80 px-3 py-1.5 rounded text-amber-400 border border-amber-500/20 relative z-20">Sweet Cola</span>
+                    </div>
+                    <div class="slider-item" role="img" aria-label="Jacuzzi area" style="background-image: url('shaving-service.jpg');">
+                        <span class="text-[10px] font-bold tracking-wider uppercase bg-black/80 px-3 py-1.5 rounded text-amber-400 border border-amber-500/20 relative z-20">Shaving Service</span>
+                    </div>
+                    <div class="slider-item" aria-hidden="true" style="background-image: url('thai-massage.jpg');">
+                        <span class="text-[10px] font-bold tracking-wider uppercase bg-black/80 px-3 py-1.5 rounded text-amber-400 border border-amber-500/20 relative z-20">Thai-Massage</span>
+                    </div>
+                    <div class="slider-item" aria-hidden="true" style="background-image: url('therapist-1.jpg');">
+                        <span class="text-[10px] font-bold tracking-wider uppercase bg-black/80 px-3 py-1.5 rounded text-amber-400 border border-amber-500/20 relative z-20">Our Therapist</span>
+                    </div>
+                    <div class="slider-item" aria-hidden="true" style="background-image: url('oil-massage.jpg');">
+                        <span class="text-[10px] font-bold tracking-wider uppercase bg-black/80 px-3 py-1.5 rounded text-amber-400 border border-amber-500/20 relative z-20">Oil-Massage</span>
+                    </div>
+                    <div class="slider-item" aria-hidden="true" style="background-image: url('therapist-2.jpg');">
+                        <span class="text-[10px] font-bold tracking-wider uppercase bg-black/80 px-3 py-1.5 rounded text-amber-400 border border-amber-500/20 relative z-20">Our Therapist</span>
+                    </div>
+                    <div class="slider-item" aria-hidden="true" style="background-image: url('Snapchat-1585899800.jpg');">
+                        <span class="text-[10px] font-bold tracking-wider uppercase bg-black/80 px-3 py-1.5 rounded text-amber-400 border border-amber-500/20 relative z-20">Luxury Room</span>
+                    </div>
+                    <div class="slider-item" aria-hidden="true" style="background-image: url('moroccan-bath.jpg');">
+                        <span class="text-[10px] font-bold tracking-wider uppercase bg-black/80 px-3 py-1.5 rounded text-amber-400 border border-amber-500/20 relative z-20">Moroccan Bath</span>
+                    </div>
+                    <div class="slider-item" aria-hidden="true" style="background-image: url('FixPlus_20260519_041654631.jpg');">
+                        <span class="text-[10px] font-bold tracking-wider uppercase bg-black/80 px-3 py-1.5 rounded text-amber-400 border border-amber-500/20 relative z-20">Jacuzzi Area</span>
+                    </div>
                 </div>
             </div>
         </div>
 
-    </main>
+   </main>
 
     <div class="w-full max-w-md mx-auto mb-12 text-center bg-black/60 backdrop-blur-md p-5 rounded-2xl border border-zinc-800/80 shadow-2xl relative z-20">
         <div class="flex justify-center items-center gap-4 mb-4">
@@ -321,6 +342,7 @@
     </div>
 
     <div class="fixed bottom-6 right-6 z-50 flex flex-col items-end">
+        
         <div id="marketingBubble" class="bg-zinc-950 border gold-border text-zinc-200 text-xs py-2 px-4 rounded-xl shadow-2xl mb-3 max-w-[240px] relative font-medium backdrop-blur-md">
             <span id="bubbleTypewriter" class="typewriter-cursor"></span>
             <div class="absolute bottom-[-6px] right-5 w-3 h-3 bg-zinc-950 border-r border-b gold-border rotate-45"></div>
